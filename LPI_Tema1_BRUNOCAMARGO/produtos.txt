@@ -1,0 +1,11 @@
+CODIGO;DESCRICAO;CATEGORIA;QUANTIDADE;PRECO;ESTOQUE_MINIMO;ATIVO
+1001;Teste;5;7;20.0;5;true
+1002;Cano PVC resistente a agua;2;42;39.99;40;true
+1003;Lampada LED;4;0;14.99;20;true
+1004;Escada;5;8;59.99;15;true
+1005;Disjuntor bipolar 20A;1;30;18.9;10;true
+1006;Fio flexivel 2,5mm rolo 100m;1;6;289.9;8;true
+1007;Torneira de jardim;2;25;24.5;10;true
+1008;Chave de fenda;3;10;12.75;12;true
+1009;Martelo de unha;3;0;35.0;5;false
+1010;Fita isolante;1;22;6.5;20;true

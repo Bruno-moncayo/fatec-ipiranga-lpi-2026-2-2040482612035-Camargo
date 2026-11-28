@@ -1,0 +1,62 @@
+SISTEMA DE CONTROLE DE ESTOQUE - ELÉTRICA BOM PREÇO
+Linguagem de Programação I - Fatec Ipiranga - 2º semestre de 2026
+Tema 1 - Prof. Veríssimo
+
+1. VERSÃO DO JDK UTILIZADA
+OpenJDK 25.0.2 (Temurin-25.0.2+10-LTS)
+
+2. ORGANIZAÇÃO DAS PASTAS
+
+LPI_Tema1_<NomeDaEquipe>/
+  +-- LEIAME.txt
+  +-- produtos.txt          (dados, com registros de exemplo)
+  +-- movimentacoes.txt     (histórico, com registros de exemplo)
+  +-- src/
+  |     +-- SistemaEstoque.java
+  +-- documento/
+        +-- LPI_Tema1_<NomeDaEquipe>_DocumentoTecnico.pdf
+
+3. COMO COMPILAR
+
+Abra o terminal na PASTA RAIZ do projeto (a que contém este LEIAME.txt)
+e execute:
+
+    javac SistemaEstoque.java
+
+Isso cria o arquivo SistemaEstoque.class.
+
+4. COMO EXECUTAR
+Na mesma pasta raiz do projeto, execute:
+
+    java SistemaEstoque
+
+5. ARQUIVOS DE DADOS
+
+Pasta onde devem estar: a pasta raiz do projeto (mesma pasta de onde
+o comando java é executado).
+
+  produtos.txt        Dados (regravado por completo a cada alteração).
+                      Leiaute: CODIGO;DESCRICAO;CATEGORIA;QUANTIDADE;
+                               PRECO;ESTOQUE_MINIMO;ATIVO
+
+  movimentacoes.txt   Histórico (cada movimentação é acrescentada ao
+                      final do arquivo).
+                      Leiaute: NUMERO;CODIGO_PRODUTO;TIPO;QUANTIDADE;
+                               SALDO_APOS
+
+  reposicao.txt       Relatório gerado pela opção 14 do menu. Não é
+                      lido pelo programa.
+
+Primeira execução: se produtos.txt e movimentacoes.txt não existirem, o
+programa avisa e inicia com cadastros vazios. Os arquivos são criados
+automaticamente na primeira gravação.
+
+6. TESTE DE LINHA INVÁLIDA
+
+Para testar o tratamento de erros, acrescente ao final de produtos.txt
+uma linha mal formatada, por exemplo:
+
+    5001;Tomada dupla;5;10;abc;5;true
+
+Ao iniciar, o programa ignora a linha, informa o número dela e o motivo,
+e carrega normalmente as demais.
